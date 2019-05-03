@@ -1,3 +1,28 @@
+## Controlador
+
+
+```
+$ rails generate controller List index
+```
+
+Genera:
+
+```
+app/controllers/list_controller.rb
+test/controllers/list_controller_test.rb
+```
+
+Agrega:
+
+```ruby
+# config/routes.rb
+
+get 'list/index'
+```
+
+## Modelo
+
+
 ```bash
 $ rails generate model List name:string
 ```

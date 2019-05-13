@@ -15,5 +15,5 @@ En este workshop vamos a construir una aplicación sencilla basada en la aplicac
 6.  [CRUD de Tarjetas](https://github.com/wyeworks/rails-workshop-2019/wiki/6.-CRUD-de-Tarjetas)
 7.  [Crear listas por defecto](https://github.com/wyeworks/rails-workshop-2019/wiki/7.-Crear-listas-por-defecto)
 8.  [Conectar la api con el frontend](https://github.com/wyeworks/rails-workshop-2019/wiki/8.-Conectar-la-api-con-el-frontend)
-9.  [9. Creación de un board en React](https://github.com/wyeworks/rails-workshop-2019/wiki/9.-Creacion-de-un-board-en-React)
+9.  [Creación de un board en React](https://github.com/wyeworks/rails-workshop-2019/wiki/9.-Creacion-de-un-board-en-React)
 
